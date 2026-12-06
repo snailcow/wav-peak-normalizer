@@ -1,9 +1,7 @@
-# wav-peak-normalizer
-Normalize .WAV files by bringing the maximum decibel peak of the file to a set value. 
-
-
 WAV Peak Normalizer
 ===================
+Normalize .WAV files by bringing the maximum decibel peak of the file to a set value. 
+
 Plain whole-file volume change (one constant gain, no compression) so each file's
 peak lands at the target level (-1 to -20 dBFS, default -10).
 Results go to  <folder of original>/normalized/<name>-N.wav . Originals are never touched.

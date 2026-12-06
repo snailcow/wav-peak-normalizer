@@ -14,18 +14,27 @@ To set as an executable, right-click wav-peak-normalizer and select "Properties"
 
 Execute by the terminal:
 
-Run:      chmod +x wav-peak-normalizer && ./wav-peak-normalizer
-          (optional: ./wav-peak-normalizer file1.wav folder/ ...  to queue files at launch)
-No GUI:   ./wav-peak-normalizer --cli -10 file1.wav file2.wav   (overwrites without asking)
+Run:      
+chmod +x wav-peak-normalizer && ./wav-peak-normalizer
+
+(optional: ./wav-peak-normalizer file1.wav folder/ ...  to queue files at launch)
+          
+No GUI:   
+./wav-peak-normalizer --cli -10 file1.wav file2.wav   (overwrites without asking)
 
 
 NOTES
 ===================
-The prebuilt binary needs glibc 2.39 (Linux Mint 22 or newer). On older Mint, build it:
-  sudo apt install build-essential pkg-config libgtk-3-dev curl
-  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh     (then restart the terminal)
-  tar xzf wav-peak-normalizer-source.tar.gz && cd wav-normalizer
-  cargo build --release          ->  target/release/wav-peak-normalizer
+The prebuilt binary needs glibc 2.39 (Linux Mint 22 or newer). 
+On older Mint, build it:
+
+sudo apt install build-essential pkg-config libgtk-3-dev curl
+
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh     (then restart the terminal)
+
+tar xzf wav-peak-normalizer-source.tar.gz && cd wav-normalizer
+
+cargo build --release          ->  target/release/wav-peak-normalizer
 
 
 SCRIPT ACTIONS ON YOUR COMPUTER
